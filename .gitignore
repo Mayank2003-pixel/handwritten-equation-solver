@@ -1,0 +1,22 @@
+# Virtual environments
+venv/
+venv310/
+tf_env/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Optional (recommended for your projects)
+*.csv
+*.zip
+*.xlsx
